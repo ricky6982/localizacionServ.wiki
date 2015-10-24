@@ -6,8 +6,9 @@
 - direccion: puede tener solo dos valores: "izq" y "der".
 
 GUI Localización de Servicios
-    -guiLugares:
-        + der: Variable que se cargara dinamicamente en función del arco seleccionado los datos correspondientes al lado derecho y contendrá los servicios asociados previamente por el usuario
+```
+- guiLugares:
+    + der: Variable que se cargara dinamicamente en función del arco seleccionado los datos correspondientes al lado derecho y contendrá los servicios asociados previamente por el usuario
     
         + izq: Variable con la misma funcion que la variable der solo que representa el lado izquierdo del arco. 
     
