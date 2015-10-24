@@ -15,15 +15,17 @@ GUI Localización de Servicios
         + add(direccion, lugar): function que permite agregar un nuevo lugar de servicio en el lado correspondiente a direccion que puede ser "izq" o "der".
     
         + remove(lugar): remueve el lugar seleccionado y lo quita de la lista a la que pertenece "der" o "izq".
-
+```
 Objetos de Interes:
 
-    - lugar: correspondiente a un servicio en un lugar terminado tendra las siguientes propiedades:
-        + idCategoria   -> Para Editar y Mostrar en la interfaz
-        + idServicio    -> Para Editar y Mostrar en la interfaz
-        + categoria     -> Información Referencial
-        + servicio      -> Información Referencial
-        + distancia     -> Información Referencial
+```
+- lugar: correspondiente a un servicio en un lugar terminado tendra las siguientes propiedades:
+  + idCategoria   -> Para Editar y Mostrar en la interfaz
+  + idServicio    -> Para Editar y Mostrar en la interfaz
+  + categoria     -> Información Referencial
+  + servicio      -> Información Referencial
+  + distancia     -> Información Referencial
+```
 
 La localización de los servicios estará representada mediante la siguiente estructura: 
 ```
@@ -42,6 +44,7 @@ edge: {
     }
 }
 ```
+
 Los servicios que el usuario creará, editará y eliminará se almacenan en la siguiente estructura:
 ```
 listadoServicios: [
